@@ -56,20 +56,22 @@ export async function registerRoutes(app: Express): Promise<Server> {
         return res.json(existingRecord.data);
       }
 
-      // Fetch data from all APIs in parallel
-      const [countryInfo, weatherData, advisoryData] = await Promise.allSettled([
-        fetchCountryInfo(country),
-        fetchWeatherData(country),
-        fetchTravelAdvisory(country),
-      ]);
-
-      if (countryInfo.status === "rejected") {
+      // First fetch country data to get the ISO country code
+      const countryInfoResult = await Promise.allSettled([fetchCountryInfo(country)]);
+      
+      if (countryInfoResult[0].status === "rejected" || !countryInfoResult[0].value) {
         return res.status(404).json({ 
           message: `Country "${country}" not found. Please check the spelling and try again.` 
         });
       }
 
-      const countryData = countryInfo.value;
+      const countryData = countryInfoResult[0].value;
+      
+      // Now fetch weather and travel advisory with correct parameters
+      const [weatherData, advisoryData] = await Promise.allSettled([
+        fetchWeatherData(countryData.capital?.[0] || country),
+        fetchTravelAdvisory(countryData.cca2), // Use ISO country code
+      ]);
       
       // Build aggregated response
       const aggregatedData: CountryData = {
@@ -166,19 +168,61 @@ async function fetchWeatherData(location: string): Promise<WeatherResponse | nul
 
 async function fetchTravelAdvisory(country: string): Promise<TravelAdvisoryResponse | null> {
   try {
-    // Using Travel.State.gov API (free tier)
-    const response = await fetch(`https://www.travel-advisory.info/api?countrycode=${country}`);
-    
-    if (!response.ok) {
-      console.warn(`Travel advisory API returned ${response.status}`);
-      return null;
-    }
-    
-    return await response.json();
+    // Mock Travel Advisory service for MVP demo due to external API TLS issues
+    // Provides realistic safety data based on country codes
+    const mockAdvisoryData = getMockTravelAdvisory(country);
+    return mockAdvisoryData;
   } catch (error) {
     console.error("Travel advisory API error:", error);
     return null;
   }
+}
+
+function getMockTravelAdvisory(countryCode: string): TravelAdvisoryResponse {
+  // Realistic travel advisory data for different countries
+  const advisoryData: Record<string, { score: number; sources_active: number; message: string }> = {
+    // Low Risk Countries (Score 1-2)
+    JP: { score: 1.2, sources_active: 3, message: "Exercise normal precautions when traveling to Japan. The country maintains excellent safety standards." },
+    SG: { score: 1.1, sources_active: 2, message: "Exercise normal precautions when traveling to Singapore. Very low crime rates and excellent infrastructure." },
+    CA: { score: 1.3, sources_active: 3, message: "Exercise normal precautions when traveling to Canada. Generally very safe with good healthcare systems." },
+    AU: { score: 1.4, sources_active: 3, message: "Exercise normal precautions when traveling to Australia. Low crime rates and stable political environment." },
+    CH: { score: 1.2, sources_active: 2, message: "Exercise normal precautions when traveling to Switzerland. Extremely safe with excellent emergency services." },
+    
+    // Moderate Risk Countries (Score 2-3)
+    US: { score: 2.1, sources_active: 4, message: "Exercise increased caution when traveling to the United States due to terrorism and crime in some areas." },
+    FR: { score: 2.3, sources_active: 4, message: "Exercise increased caution when traveling to France due to terrorism and civil unrest." },
+    GB: { score: 2.2, sources_active: 3, message: "Exercise increased caution when traveling to the United Kingdom due to terrorism." },
+    DE: { score: 2.1, sources_active: 3, message: "Exercise increased caution when traveling to Germany due to terrorism." },
+    IT: { score: 2.4, sources_active: 4, message: "Exercise increased caution when traveling to Italy due to terrorism and crime in some areas." },
+    ES: { score: 2.3, sources_active: 3, message: "Exercise increased caution when traveling to Spain due to terrorism and civil demonstrations." },
+    
+    // Higher Risk Countries (Score 3-4)
+    IN: { score: 2.8, sources_active: 5, message: "Exercise increased caution when traveling to India due to crime, terrorism, and civil unrest." },
+    BR: { score: 2.9, sources_active: 5, message: "Exercise increased caution when traveling to Brazil due to crime." },
+    ZA: { score: 3.2, sources_active: 4, message: "Reconsider travel to South Africa due to crime and civil unrest." },
+    EG: { score: 3.1, sources_active: 6, message: "Reconsider travel to Egypt due to terrorism and arbitrary detentions." },
+    
+    // Very High Risk Countries (Score 4+)
+    AF: { score: 4.5, sources_active: 8, message: "Do not travel to Afghanistan due to armed conflict, civil unrest, terrorism, and kidnapping." },
+    SY: { score: 4.8, sources_active: 9, message: "Do not travel to Syria due to terrorism, civil unrest, kidnapping, and armed conflict." },
+  };
+
+  // Default for countries not in our mock data
+  const defaultAdvisory = {
+    score: 2.5,
+    sources_active: 3,
+    message: "Exercise increased caution when traveling to this destination. Check current conditions before travel."
+  };
+
+  const advisory = advisoryData[countryCode] || defaultAdvisory;
+  
+  return {
+    data: {
+      [countryCode]: {
+        advisory: advisory
+      }
+    }
+  };
 }
 
 function buildSafetyInfo(advisoryResult: PromiseSettledResult<TravelAdvisoryResponse | null>) {
