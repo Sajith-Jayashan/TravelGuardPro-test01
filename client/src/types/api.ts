@@ -6,6 +6,10 @@ export interface CountryData {
     currency: string;
     flag: string;
     code: string;
+    coordinates: {
+      lat: number;
+      lng: number;
+    };
   };
   safety: {
     level: string;
@@ -23,6 +27,10 @@ export interface CountryData {
     visibility: string;
     humidity: number;
     wind: string;
+    windSpeed: number;
+    windDirection: number;
+    pressure: number;
+    cloudiness: number;
     feelsLike: number;
     forecast: Array<{
       day: string;
@@ -30,6 +38,21 @@ export interface CountryData {
       highTemp: number;
       lowTemp: number;
     }>;
+  };
+  airQuality: {
+    aqi: number;
+    pm2_5: number;
+    pm10: number;
+    no2: number;
+    forecast: Array<{
+      time: string;
+      value: number;
+    }>;
+  };
+  uvIndex: {
+    current: number;
+    max: number;
+    level: string;
   };
   emergencyContacts: {
     police: string;

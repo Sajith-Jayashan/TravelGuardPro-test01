@@ -1,0 +1,947 @@
+[
+    {
+        "country": {
+            "name": "Afghanistan",
+            "ISOCode": "AF"
+        },
+        "police": {
+            "all": [
+                "119"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "119"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Albania",
+            "ISOCode": "AL"
+        },
+        "police": {
+            "all": [
+                "129"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "127"
+            ]
+        },
+        "fire": {
+            "all": [
+                "128"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Algeria",
+            "ISOCode": "DZ"
+        },
+        "police": {
+            "all": [
+                "17"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "14"
+            ]
+        },
+        "fire": {
+            "all": [
+                "14"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Argentina",
+            "ISOCode": "AR"
+        },
+        "police": {
+            "all": [
+                "101"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "107"
+            ]
+        },
+        "fire": {
+            "all": [
+                "100"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Australia",
+            "ISOCode": "AU"
+        },
+        "police": {
+            "all": [
+                "000"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "000"
+            ]
+        },
+        "fire": {
+            "all": [
+                "000"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Austria",
+            "ISOCode": "AT"
+        },
+        "police": {
+            "all": [
+                "133"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "144"
+            ]
+        },
+        "fire": {
+            "all": [
+                "122"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Bangladesh",
+            "ISOCode": "BD"
+        },
+        "police": {
+            "all": [
+                "999"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "999"
+            ]
+        },
+        "fire": {
+            "all": [
+                "999"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Belgium",
+            "ISOCode": "BE"
+        },
+        "police": {
+            "all": [
+                "101"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Brazil",
+            "ISOCode": "BR"
+        },
+        "police": {
+            "all": [
+                "190"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "192"
+            ]
+        },
+        "fire": {
+            "all": [
+                "193"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Canada",
+            "ISOCode": "CA"
+        },
+        "police": {
+            "all": [
+                "911"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "911"
+            ]
+        },
+        "fire": {
+            "all": [
+                "911"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "China",
+            "ISOCode": "CN"
+        },
+        "police": {
+            "all": [
+                "110"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "120"
+            ]
+        },
+        "fire": {
+            "all": [
+                "119"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Denmark",
+            "ISOCode": "DK"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Egypt",
+            "ISOCode": "EG"
+        },
+        "police": {
+            "all": [
+                "122"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "123"
+            ]
+        },
+        "fire": {
+            "all": [
+                "180"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Finland",
+            "ISOCode": "FI"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "France",
+            "ISOCode": "FR"
+        },
+        "police": {
+            "all": [
+                "17"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "15"
+            ]
+        },
+        "fire": {
+            "all": [
+                "18"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Germany",
+            "ISOCode": "DE"
+        },
+        "police": {
+            "all": [
+                "110"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Greece",
+            "ISOCode": "GR"
+        },
+        "police": {
+            "all": [
+                "100"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "166"
+            ]
+        },
+        "fire": {
+            "all": [
+                "199"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "India",
+            "ISOCode": "IN"
+        },
+        "police": {
+            "all": [
+                "100"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "102"
+            ]
+        },
+        "fire": {
+            "all": [
+                "101"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Indonesia",
+            "ISOCode": "ID"
+        },
+        "police": {
+            "all": [
+                "110"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "118"
+            ]
+        },
+        "fire": {
+            "all": [
+                "113"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Ireland",
+            "ISOCode": "IE"
+        },
+        "police": {
+            "all": [
+                "999"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "999"
+            ]
+        },
+        "fire": {
+            "all": [
+                "999"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Italy",
+            "ISOCode": "IT"
+        },
+        "police": {
+            "all": [
+                "113"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "118"
+            ]
+        },
+        "fire": {
+            "all": [
+                "115"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Japan",
+            "ISOCode": "JP"
+        },
+        "police": {
+            "all": [
+                "110"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "119"
+            ]
+        },
+        "fire": {
+            "all": [
+                "119"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Malaysia",
+            "ISOCode": "MY"
+        },
+        "police": {
+            "all": [
+                "999"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "999"
+            ]
+        },
+        "fire": {
+            "all": [
+                "999"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Mexico",
+            "ISOCode": "MX"
+        },
+        "police": {
+            "all": [
+                "911"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "911"
+            ]
+        },
+        "fire": {
+            "all": [
+                "911"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Netherlands",
+            "ISOCode": "NL"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "New Zealand",
+            "ISOCode": "NZ"
+        },
+        "police": {
+            "all": [
+                "111"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "111"
+            ]
+        },
+        "fire": {
+            "all": [
+                "111"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Norway",
+            "ISOCode": "NO"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "113"
+            ]
+        },
+        "fire": {
+            "all": [
+                "110"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Pakistan",
+            "ISOCode": "PK"
+        },
+        "police": {
+            "all": [
+                "15"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "115"
+            ]
+        },
+        "fire": {
+            "all": [
+                "16"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Philippines",
+            "ISOCode": "PH"
+        },
+        "police": {
+            "all": [
+                "911"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "911"
+            ]
+        },
+        "fire": {
+            "all": [
+                "911"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Poland",
+            "ISOCode": "PL"
+        },
+        "police": {
+            "all": [
+                "997"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "999"
+            ]
+        },
+        "fire": {
+            "all": [
+                "998"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Portugal",
+            "ISOCode": "PT"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Russia",
+            "ISOCode": "RU"
+        },
+        "police": {
+            "all": [
+                "102"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "103"
+            ]
+        },
+        "fire": {
+            "all": [
+                "101"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Saudi Arabia",
+            "ISOCode": "SA"
+        },
+        "police": {
+            "all": [
+                "999"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "997"
+            ]
+        },
+        "fire": {
+            "all": [
+                "998"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Singapore",
+            "ISOCode": "SG"
+        },
+        "police": {
+            "all": [
+                "999"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "995"
+            ]
+        },
+        "fire": {
+            "all": [
+                "995"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "South Africa",
+            "ISOCode": "ZA"
+        },
+        "police": {
+            "all": [
+                "10111"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "10177"
+            ]
+        },
+        "fire": {
+            "all": [
+                "10177"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "South Korea",
+            "ISOCode": "KR"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "119"
+            ]
+        },
+        "fire": {
+            "all": [
+                "119"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Spain",
+            "ISOCode": "ES"
+        },
+        "police": {
+            "all": [
+                "091"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "061"
+            ]
+        },
+        "fire": {
+            "all": [
+                "080"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Sri Lanka",
+            "ISOCode": "LK"
+        },
+        "police": {
+            "all": [
+                "119"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "1990"
+            ]
+        },
+        "fire": {
+            "all": [
+                "110"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Sweden",
+            "ISOCode": "SE"
+        },
+        "police": {
+            "all": [
+                "112"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "112"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Switzerland",
+            "ISOCode": "CH"
+        },
+        "police": {
+            "all": [
+                "117"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "144"
+            ]
+        },
+        "fire": {
+            "all": [
+                "118"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Thailand",
+            "ISOCode": "TH"
+        },
+        "police": {
+            "all": [
+                "191"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "1669"
+            ]
+        },
+        "fire": {
+            "all": [
+                "199"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Turkey",
+            "ISOCode": "TR"
+        },
+        "police": {
+            "all": [
+                "155"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "112"
+            ]
+        },
+        "fire": {
+            "all": [
+                "110"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "United Kingdom",
+            "ISOCode": "GB"
+        },
+        "police": {
+            "all": [
+                "999"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "999"
+            ]
+        },
+        "fire": {
+            "all": [
+                "999"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "United States",
+            "ISOCode": "US"
+        },
+        "police": {
+            "all": [
+                "911"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "911"
+            ]
+        },
+        "fire": {
+            "all": [
+                "911"
+            ]
+        }
+    },
+    {
+        "country": {
+            "name": "Vietnam",
+            "ISOCode": "VN"
+        },
+        "police": {
+            "all": [
+                "113"
+            ]
+        },
+        "ambulance": {
+            "all": [
+                "115"
+            ]
+        },
+        "fire": {
+            "all": [
+                "114"
+            ]
+        }
+    }
+]

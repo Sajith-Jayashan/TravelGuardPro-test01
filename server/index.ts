@@ -1,10 +1,30 @@
 import express, { type Request, Response, NextFunction } from "express";
 import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
+import * as dotenv from 'dotenv';
+import { connectDB } from "./db";
+import { setupAuth } from "./auth";
+import session from "express-session";
+import passport from "passport";
+import { exec } from "child_process";
+
+dotenv.config();
 
 const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
+
+// Session Middleware
+app.use(session({
+  secret: process.env.SESSION_SECRET || 'travelguard-secret',
+  resave: false,
+  saveUninitialized: false,
+  cookie: { secure: process.env.NODE_ENV === 'production' }
+}));
+
+// Passport Middleware
+app.use(passport.initialize());
+app.use(passport.session());
 
 app.use((req, res, next) => {
   const start = Date.now();
@@ -36,6 +56,10 @@ app.use((req, res, next) => {
   next();
 });
 
+// Initialize DB and Auth
+connectDB();
+setupAuth();
+
 (async () => {
   const server = await registerRoutes(app);
 
@@ -64,8 +88,14 @@ app.use((req, res, next) => {
   server.listen({
     port,
     host: "0.0.0.0",
-    reusePort: true,
   }, () => {
     log(`serving on port ${port}`);
+
+    // Auto-open browser in development
+    if (app.get("env") === "development") {
+      const url = `http://localhost:${port}`;
+      const start = (process.platform == 'darwin' ? 'open' : process.platform == 'win32' ? 'start' : 'xdg-open');
+      exec(`${start} ${url}`);
+    }
   });
 })();
